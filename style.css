@@ -1,0 +1,69 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #4c00ff, #8e44ad);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container, .form-container {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  width: 350px;
+}
+
+h1, h2 {
+  color: #4c00ff;
+}
+
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 10px 20px;
+  background: #4c00ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  cursor: pointer;
+}
+.btn:hover {
+  background: #3800b0;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+label {
+  text-align: left;
+  display: block;
+  color: #333;
+  font-weight: bold;
+}
+
+.ticket {
+  margin-top: 25px;
+  background: #f6f6ff;
+  border: 2px dashed #4c00ff;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+p a {
+  color: #4c00ff;
+  text-decoration: none;
+}
+p a:hover {
+  text-decoration: underline;
+}

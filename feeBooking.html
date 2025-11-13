@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fee Booking - College E-Ticket</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    function generateTicket(event) {
+      event.preventDefault();
+      const name = document.getElementById("name").value;
+      const roll = document.getElementById("roll").value;
+      const dept = document.getElementById("dept").value;
+      const sem = document.getElementById("sem").value;
+      const amount = document.getElementById("amount").value;
+      const ticketId = Math.floor(Math.random() * 9000) + 1000;
+
+      document.getElementById("ticket").innerHTML = `
+        <div class="ticket">
+          <h3>🎟️ E-Ticket Generated</h3>
+          <p><strong>Ticket ID:</strong> ${ticketId}</p>
+          <p><strong>Name:</strong> ${name}</p>
+          <p><strong>Roll No:</strong> ${roll}</p>
+          <p><strong>Department:</strong> ${dept}</p>
+          <p><strong>Semester:</strong> ${sem}</p>
+          <p><strong>Amount Paid:</strong> ₹${amount}</p>
+          <p>✅ Payment Successful!</p>
+        </div>
+      `;
+    }
+  </script>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Pay College Fees</h2>
+    <form onsubmit="generateTicket(event)">
+      <label>Name</label>
+      <input type="text" id="name" required>
+
+      <label>Roll Number</label>
+      <input type="text" id="roll" required>
+
+      <label>Department</label>
+      <select id="dept" required>
+        <option value="">Select Department</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="MECH">MECH</option>
+        <option value="EEE">EEE</option>
+      </select>
+
+      <label>Semester</label>
+      <select id="sem" required>
+        <option value="">Select Semester</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+        <option value="6">6</option>
+        <option value="7">7</option>
+        <option value="8">8</option>
+      </select>
+
+      <label>Amount (₹)</label>
+      <input type="number" id="amount" placeholder="Enter amount" required>
+
+      <button type="submit" class="btn">Pay Now</button>
+    </form>
+
+    <div id="ticket"></div>
+  </div>
+</body>
+</html>
